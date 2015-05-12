@@ -4,7 +4,7 @@ SuperPutty is a Windows application used primarily as a window manager for the P
 SuperPutty does not do any ssh or terminal management itself since PuTTY does an excellent job of this.
  
 ### License ###
-Licensed under a liberal MIT/X11 License, which allows this program and source code to be used in both commercial and non-commercial applications. Complete text can be found in the [https://code.google.com/p/superputty/source/browse/trunk/License.txt License.txt] file inside the download.
+Licensed under a liberal MIT/X11 License, which allows this program and source code to be used in both commercial and non-commercial applications. Complete text can be found in the [https://github.com/jimradford/superputty/blob/master/License.txt License.txt] file inside the download.
 
 ### System Requirements ###
   * A PC running Windows (XP, Vista, Windows 7, Windows 8, Windows 10)
