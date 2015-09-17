@@ -15,3 +15,5 @@ SuperPutty is written in C# and runs on any Windows platform supporting the .NET
 
 ## Project Status ##
 SuperPutty is stable and usable. Please report any bugs in the issue tracker
+
+[![Build status](https://ci.appveyor.com/api/projects/status/s6thtyntec4beaqk/branch/master?svg=true)](https://ci.appveyor.com/project/jimradford/superputty/branch/master)
