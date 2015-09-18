@@ -4,10 +4,11 @@ SuperPutty is a Windows application used primarily as a window manager for the P
 SuperPutty does not do any ssh or terminal management itself since PuTTY does an excellent job of this.
 
 ### License ###
-Licensed under a liberal MIT/X11 License, which allows this program and source code to be used in both commercial and non-commercial applications. Complete text can be found in the [License.txt](https://github.com/jimradford/superputty/blob/master/License.txt) file inside the download.
+Licensed under a liberal MIT/X11 License, which allows this program and source code to be used in both commercial and non-commercial applications. Complete text can be found in the [License.txt](https://github.com/jimradford/superputty/blob/master/License.txt) file included with the download.
 
 ### System Requirements ###
-  * A PC running Windows (XP, Vista, Windows 7, Windows 8)
+  * A PC running Windows (XP, Vista, Windows 7, Windows 8, Windows 10)
+  * Running under Linux with Mono and or Wine is not supported due to the Windows proprietary hooks required for the application to run properly
   * The Microsoft .NET Framework 3.5 or newer
   * 32 and 64 bit operating systems are supported
   * The [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) SSH Client
@@ -20,7 +21,7 @@ Visit the [Downloads] (https://github.com/jimradford/superputty/releases) Releas
 Source code can be downloaded from our [Git repository](https://github.com/jimradford/superputty)
 More information on the source code and requirements can be found [in our Developers document](Developers.md)
 #### Install SuperPutty ####
-SuperPutty is currently packaged as a ZIP file. Simply unzip the files to a chosen location on your local disk.  It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.6".
+SuperPutty is currently packaged as a ZIP file. Simply unzip the files to a chosen location on your local disk. It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.6".
 
 Depending on the version, the newly extracted files will look something:
 ```
@@ -110,8 +111,3 @@ A scripting language to automate tasks such as logging in is scheduled to be add
 
 ## External Articles ##
   * A great guide on getting SuperPutty setup.  http://automation-nation.org/superputty-tutorial
-
-## Known Forks ##
-  * https://github.com/phendryx/superputty
-  * https://github.com/akngo/superputty
-  * https://github.com/revo22/SuperPutty
