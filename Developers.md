@@ -3,6 +3,19 @@
 ## Introduction
 These are some guidelines that developers should be using when working on the SuperPuTTY application as developers
 
+## Compiling SuperPuTTY From Source Code
+
+### Prerequisites:
+#### Using Visual Studio
+* Visual Studio 2010 or Newer
+* Wix Toolset (Optional, if you want to create an installer) Download from http://wixtoolset.org/
+* NUnit (Optional, to run unit tests) 
+* Git Source Control Provider (Recommended, integrates Git inside of Visual Studio IDE)
+
+Clone repository from GitHub https://github.com/jimradford/superputty
+Open SuperPutty.sln with Visual Studio, Press the F6 Key to build solution
+
+
 ## Patches
 
 If you have made changes to the SuperPuTTY Application or fixed a bug please send a pull request with your changes. If you prefer you can submit a patch as a unified diff in the issue tracker. Patches should be made against the trunk (Master) branch in most cases.
