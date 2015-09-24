@@ -1,0 +1,8 @@
+This page is a place for developers who are actively working on features (or bug fixes) to share basic plans. Details which need to be discussed further should be opened as issues in the issue tracker (make sure to create a link). I hope this will allow everyone to keep their plans open and minimize overlap in features.
+
+# @jimradford is working on:
+* Final Release of 1.4.0.7
+* The Ability to send multiple commands to putty sessions Issue #272
+* Load and Save Sessions from/to Network Issue #518 (Plugin Based)
+* Keep command history over program restart Issue #482  
+* NullReferenceException on first install Issue #379 
