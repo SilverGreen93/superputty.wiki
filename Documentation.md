@@ -42,7 +42,7 @@ themes
     * **Import Sessions** This allows you to import session configuration information from putty, puttyCM, older versions of SuperPutty or files exported by current versions of SuperPutty
     * **Export Sessions** Export all sessions currently configured to an xml file for archival or for importing to another machine running SuperPutty
     * **Open Session** Opens a dialog box with a list of your sessions, double clicking on any session will star that session.
-    * **Switch Session** Switch focus to another running sessions, can also be configured as a hot-key for switching in Tools -> Options
+    * **Switch Session** Switch focus to another running sessions, can also be configured as a hot-key for switching under the Tools -> Options menu
     * **Edit Sessions in Notepad** Launches notepad with the raw xml session date for manual updates.
     * **Reload Sessions** Reloads the session database
     * **Save Layout** Saves the current window states and open sessions to the currently running Layout configuration
@@ -71,15 +71,39 @@ themes
         * Settings Folder (required): The local location you wish to store session and layout databases. Also contains the themes folder for customizing session icons.
         * Default Layout: The layout to load when the application starts which will restore any sessions and tab locations
       * **GUI Tab** Graphical user interface specific settings are configured here. Holding your mouse over any field will open a tooltip describing the settings purpose.
-      * **Shortcuts Tab** Here you can define shortcut keys to execute specific functions in SuperPutty
+      * **Shortcuts Tab** Here you can define shortcut keys to execute specific pre-defined functions in SuperPutty
       * **Advanced Tab** Control advance application settings
   * **Help Menu**
     * **Documentation** Opens the local documentation if installed, otherwise prompts you to load the online documentation (this)
-    * **Diagnostics** Allows you to configure log window location
+    * **Diagnostics** Useful tools for developers, Log Window Locations will print the location of any open session windows to the log, Kill stray processes will kill any putty.exe instances running
     * **Check for updates** Check for a newer version of the SuperPutty application
-    * **About SuperPutty** Brings up a dialog box with information on the SuperPutty application
+    * **About SuperPutty** Brings up a dialog box with information on the SuperPutty application itself
 
 ### Hotkeys ###
+
+The SuperPuTTY application allows you to define hotkeys to run a specific predefined task. By Default there are two preset hotkeys:
+   * F2 Open SuperPuTTY Options Dialog
+   * F11 Switch To/From Fullscreen mode
+
+Other Hotkeys (cannot be changed by user)
+   * CTRL+SHIFT+F8 Toggle command mask mode
+   * F3 Display or Hide the Menu Bar
+   * CTRL+S Save current window layout to the active layout
+
+Additional hotkeys can be configured to do certain tasks and can be found in the Tools->Options->Shortcuts menu option.
+
+Predefined Task List
+   * CloseTab closes the tab currently in focus
+   * NextTab Causes the next tab to become focused, Order is determined by the order tabs were opened
+   * PrevTab Causes the previous tab to become focused
+   * Options Open the SuperPuTTY options dialog box
+   * FullScreen switch the application to Full Screen Mode
+   * OpenSession
+   * SwitchSession Bring up the session selector window
+   * DuplicateSession
+   * GotoCommandBar sets the active control to the Command Bar command input field
+   * GotoConnectBar sets the active control to the Connection bar host input field
+   * FocusActiveSession resets the focus to the last active session
 
 #### Configuration Files ####
 
@@ -96,7 +120,8 @@ themes
 ### Command Line Arguments ###
 SuperPutty can be started and controlled from the command line. This allows SuperPutty to be started from other applications. Starting _SuperPutty.exe --help_ from a command prompt will open a dialog showing valid command line arguments
 ### Command Bar ###
-The command bar is used to send commands to open sessions. You can also mask any input in this box by enabling Toggle Command Mask `[CTRL+SHIFT+F8]` All keystrokes are passed through. There is a known bug ([Issue 339](https://code.google.com/p/superputty/issues/detail?id=339)) which does not pass the enter key when sent by itself
+The command bar is used to send commands to open sessions. You can also mask any input in this box by enabling Toggle Command Mask `[CTRL+SHIFT+F8]` All keystrokes are passed through. 
+
 ### File Transfers ###
 ### Layouts ###
 ## Scripting ##
