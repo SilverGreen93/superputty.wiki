@@ -5,14 +5,14 @@ Welcome! When we migrated from Google Code we imported all the existing issues i
 * Are reported against old versions of SuperPuTTY
 * Where we are unable to reproduce reliably in the current version of SuperPuTTY
 
-All hope is not lost! We still want to fix the issues. So what we ask of you is to open a new issue in the GitHub issue tracker, Feel free to reference the original issue (Just putting **Related to Issue #XXX*** in the new issue report will provide a link back to the original issue).
+All hope is not lost! We still want to fix the issues. So what we ask of you is to open a new issue in the GitHub issue tracker, Feel free to reference the original issue (Just putting **Related to Issue #XXX** in the new issue report will provide a link back to the original issue).
 
 Please verify your issue exists in the current release version of SuperPuTTY and Make sure to:
 
-1) Provide the Version of SuperPutty you are using
-2) Provides Steps to Reproduce the issue
-3) Include any screen captures or logs you can that will help us reproduce the issue
-4) Provide Expectations, for example What you thought SHOULD have happened.
+1. Provide the Version of SuperPutty you are using
+1. Provides Steps to Reproduce the issue
+1. Include any screen captures or logs you can that will help us reproduce the issue
+1. Provide Expectations, for example What you thought SHOULD have happened.
 
 Thank you for your efforts!
 
