@@ -21,7 +21,10 @@ Visit the [Downloads] (https://github.com/jimradford/superputty/releases) Releas
 Source code can be downloaded from our [Git repository](https://github.com/jimradford/superputty)
 More information on the source code and requirements can be found [in our Developers document](Developers.md)
 #### Install SuperPutty ####
-SuperPutty is currently packaged as a ZIP file. Simply unzip the files to a chosen location on your local disk. It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.6".
+SuperPuTTY as of v1.4.0.7 is available with an installer, look for the file named 
+SuperPuttySetup-vx.x.x.x.msi where the x's are replaced by the version number on the downloads page. This is the recommended way to install SuperPuTTY
+
+SuperPuTTY is available as a portable ZIP file, Simply unzip the files to a chosen location on your local disk. It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.7".
 
 Depending on the version, the newly extracted files will look something:
 ```
