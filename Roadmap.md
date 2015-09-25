@@ -6,3 +6,9 @@ This page is a place for developers who are actively working on features (or bug
 * Load and Save Sessions from/to Network Issue #518 (Plugin Based)
 * Keep command history over program restart Issue #482  
 * NullReferenceException on first install Issue #379 
+
+# @joeyhub is working on:
+* A possible candidate for a major release (1.5 or 1.6) with significant changes to the internal data handling.
+* Load and Save Sessions from/to Network Issue #518 (Plugin Based)
+* Moderate bugs and features related to own workflow (prefix tabs names, open with).
+* Gathering a list of own feature ideas and proposals the status of which is uncertain.
