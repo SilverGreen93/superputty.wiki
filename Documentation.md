@@ -108,7 +108,9 @@ Predefined Task List
 
 #### Configuration Files ####
 
-SuperPuTTY's main settings file is located in where the USERPROFILE environmental variable is pointed. It is called SuperPuTTY.Settings. You should not directly edit this file but instead use the Tools->Options (**F2** Key) to change settings.
+SuperPuTTY's main settings file is by default located where the USERPROFILE environmental variable is pointed. It is called SuperPuTTY.Settings. You should not directly edit this file but instead use the Tools->Options (**F2** Key) to change settings.
+
+If the SuperPutty.settings file does not exist it will be created in the USERPROFILE directory. It can be moved to the Folder where the SuperPutty.exe is located and will be loaded and saved to that location for a more portable solution.
 
 From a Windows Command Prompt (cmd.exe) you can type the following command to view the folder location where the settings are located:
 
