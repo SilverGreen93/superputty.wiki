@@ -9,6 +9,6 @@ This page is a place for developers who are actively working on features (or bug
 
 # @joeyhub is working on:
 * A possible candidate for a major release (1.5 or 1.6) with significant changes to the internal data handling.
-* Load and Save Sessions from/to Network Issue #518 (Plugin Based) - Integrated into tree with potential for realtime updates.
+* Load and Save Sessions from/to Network Issue #518 (Plugin Based)
 * Moderate bugs and features related to own workflow (prefix tabs names, open with).
 * Gathering a list of own feature ideas and proposals the status of which is uncertain.
