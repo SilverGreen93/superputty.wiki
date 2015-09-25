@@ -1,5 +1,6 @@
 Welcome! When we migrated from Google Code we imported all the existing issues in the google issue tracker. This turns out has made it difficult to correspond with the original person reporting the issue. So to fix this we are going to Close all existing issues that either:
 
+* Issue appears to be solved in a later version of SuperPuTTY or Solution was provided in Issue Comments
 * Need more information from the original reporter or other commenters
 * Are reported against old versions of SuperPuTTY
 * Where we are unable to reproduce reliably in the current version of SuperPuTTY
