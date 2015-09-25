@@ -82,31 +82,43 @@ themes
 ### Hotkeys ###
 
 The SuperPuTTY application allows you to define hotkeys to run a specific predefined task. By Default there are two preset hotkeys:
-   * F2 Open SuperPuTTY Options Dialog
-   * F11 Switch To/From Fullscreen mode
+   * **F2** Open SuperPuTTY Options Dialog
+   * **F11** Switch To/From Fullscreen mode
 
 Other Hotkeys (cannot be changed by user)
-   * CTRL+SHIFT+F8 Toggle command mask mode
-   * F3 Display or Hide the Menu Bar
-   * CTRL+S Save current window layout to the active layout
+   * **CTRL+SHIFT+F8** Toggle command mask mode
+   * **F3** Display or Hide the Menu Bar
+   * **CTRL+S** Save current window layout to the active layout
 
 Additional hotkeys can be configured to do certain tasks and can be found in the Tools->Options->Shortcuts menu option.
 
 Predefined Task List
-   * CloseTab closes the tab currently in focus
-   * NextTab Causes the next tab to become focused, Order is determined by the order tabs were opened
-   * PrevTab Causes the previous tab to become focused
-   * Options Open the SuperPuTTY options dialog box
-   * FullScreen switch the application to Full Screen Mode
-   * OpenSession
-   * SwitchSession Bring up the session selector window
-   * DuplicateSession
-   * GotoCommandBar sets the active control to the Command Bar command input field
-   * GotoConnectBar sets the active control to the Connection bar host input field
-   * FocusActiveSession resets the focus to the last active session
-   * OpenScriptEditor open a dialog allowing you to load/save/edit and send the resulting multiline list of commands to active session windows
+   * **CloseTab** closes the tab currently in focus
+   * **NextTab** Causes the next tab to become focused, Order is determined by the order tabs were opened
+   * **PrevTab** Causes the previous tab to become focused
+   * **Options** Open the SuperPuTTY options dialog box
+   * **FullScreen** switch the application to Full Screen Mode
+   * **OpenSession**
+   * **SwitchSession** Bring up the session selector window
+   * **DuplicateSession**
+   * **GotoCommandBar** sets the active control to the Command Bar command input field
+   * **GotoConnectBar** sets the active control to the Connection bar host input field
+   * **FocusActiveSession** resets the focus to the last active session
+   * **OpenScriptEditor** open a dialog allowing you to load/save/edit and send the resulting multiline list of commands to active session windows
 
 #### Configuration Files ####
+
+SuperPuTTY's main settings file is located in where the USERPROFILE environmental variable is pointed. It is called SuperPuTTY.Settings. You should not directly edit this file but instead use the Tools->Options (**F2** Key) to change settings.
+
+From a Windows Command Prompt (cmd.exe) you can type the following command to view the folder location where the settings are located:
+
+    C:\>echo %USERPROFILE%
+
+Will show something similar to this:
+
+    C:\Users\jradford
+
+For advanced logging settings and application runtime settings there is a file called SuperPutty.exe.config in the application directory that allows runtime configuration of the SuperPuTTY Application. If you are familier with Log4Net this is where the settings are. This file is for advanced users and in most cases will be left default.
 
 ### Windows and Toolbars ###
 
@@ -117,6 +129,8 @@ Predefined Task List
 #### Layout Toolwindow ####
 
 #### Log Viewer ####
+
+This opens a logging window useful for debugging or error reporting
 
 ### Command Line Arguments ###
 SuperPutty can be started and controlled from the command line. This allows SuperPutty to be started from other applications. Starting _SuperPutty.exe --help_ from a command prompt will open a dialog showing valid command line arguments
@@ -130,10 +144,11 @@ A scripting language to automate tasks such as logging in is scheduled to be add
 ### Script Reference ###
 ### Script Examples ###
 ## Known Issues ##
-  * Conflict with TeamViewer's QuickConnect Feature ([Issue 309](https://code.google.com/p/superputty/issues/detail?id=309))
+  * Conflict with TeamViewer's QuickConnect Feature ([Issue 309](https://github.com/jimradford/superputty/issues/309))
 > > "This issue is being caused by TeamViewer's QuickConnect feature that adds an additional button to every windows toolbar for easy sharing. Adding putty.exe to exception list under the advanced settings solves the problem for me." ([phil.pav](https://code.google.com/p/superputty/issues/detail?id=309#c5))
 
-  * Click the Issues tab for other bug reports from users and developers
+  * Click the Issues tab button on the right for other bug reports from users and developers
 
 ## External Articles ##
   * A great guide on getting SuperPutty setup.  http://automation-nation.org/superputty-tutorial
+  * Using SuperPuTTY with [GNS3](http://www.gns3.com/) Video https://www.youtube.com/watch?v=ftl-daekJ8c
