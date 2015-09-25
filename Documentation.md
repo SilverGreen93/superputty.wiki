@@ -104,6 +104,7 @@ Predefined Task List
    * GotoCommandBar sets the active control to the Command Bar command input field
    * GotoConnectBar sets the active control to the Connection bar host input field
    * FocusActiveSession resets the focus to the last active session
+   * OpenScriptEditor open a dialog allowing you to load/save/edit and send the resulting multiline list of commands to active session windows
 
 #### Configuration Files ####
 
