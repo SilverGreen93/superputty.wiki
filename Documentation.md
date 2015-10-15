@@ -74,6 +74,39 @@ themes
         * Settings Folder (required): The local location you wish to store session and layout databases. Also contains the themes folder for customizing session icons.
         * Default Layout: The layout to load when the application starts which will restore any sessions and tab locations
       * **GUI Tab** Graphical user interface specific settings are configured here. Holding your mouse over any field will open a tooltip describing the settings purpose.
+         * **Session Tree**
+            * Font - Change the default font used in the session tree list
+            * Search - Set the session tree search method
+               * CaseSensitive Forces searches to be case sensitive
+               * CaseInsensitive Forces searches to be non case sensitive
+               * Regex Allows using a regular expression when searching for sessions
+            * Options: 
+               * Expand on Startup forces session tree view to be full expanded when SuperPuTTY opens
+               * Show Lines between nodes in session list
+               * Show Search allows you to make the search box visible or hidden
+         * **Tabs and Docking**
+            * Tab Text - Changes how the text on open tabs are displayed
+               * Static ??
+               * Dynamic ??
+               * Mixed ??
+            * Switching - Set the method and order for hotkey switching between tabs
+               * Visual: Left to Right, Top to Bottom
+               * Open: In the order in which the tabs were opened
+               * MRU: Most recently used, similar to ALT+TAB in Windows
+            * Other: 
+               * Restrict Content to Document Tabs ??
+               * Restrict Floating Windows when checked does not allow tabs to be undocked
+               * Ask for Confirmation when closing multiple tabs when checked will confirm you want to close open tabs when exiting the application
+         * **Session Panel**
+            * Enable New Session menu ?? 
+         * **File Transfer Options**
+            * **Home Directory Prefix** is the default path prepended to the username for remote hosts. For example: if your home directory path is "/home/user/jradford", we only know your username, so that allows you to tell SuperPuTTY where to initially load remote files from.
+            * **Root Directory Prefix** is only used when the username is "root", most times it should be simply "/" since root's home directory is generally "/root" on most *nix systems.
+         * **Misc**
+            * Opacity sets the opacity of the SuperPuTTY application, The lower the number the more visible background windows will be
+            * Minimize to Tray when checked forces SuperPuTTY to minimize to the tray area instead of the Windows Task Bar
+            * Show Document Icons ??
+            * Case Sensitive Search ??
       * **Shortcuts Tab** Here you can define shortcut keys to execute specific pre-defined functions in SuperPutty
       * **Advanced Tab** Control advance application settings
   * **Help Menu**
