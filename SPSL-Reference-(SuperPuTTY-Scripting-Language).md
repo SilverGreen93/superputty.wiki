@@ -45,9 +45,9 @@ Commands start with a keyword and are followed by a space and any arguments appr
     SENDKEY
     Description: Send keystrokes to terminal sessions
     Status: **Not Implemented**
-    Parameters: Keystrokes encapsulated in brackets
-    Example: SENDKEY [ENTER]
-    Example: SENDKEY [^L]
+    Parameters: Keystrokes encapsulated in parenthesis See: https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send%28v=vs.110%29.aspx
+    Example: SENDKEY {ENTER}
+    Example: SENDKEY {^L}
 ---
     SLEEP
     Description: Delay execution of next script line for the specified number of milliseconds. 1000ms = 1 sec
