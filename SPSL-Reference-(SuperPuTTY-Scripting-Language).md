@@ -26,9 +26,9 @@ Commands start with a keyword and are followed by a space and any arguments appr
 ---
     OPENSESSION
     Description: Launch/Open a new session
-    Status: **Not Implemented**
+    Status: Implemented
     Parameters: Session Name
-    Example: OPENSESSION foo.bar.com
+    Example: OPENSESSION SessionID
 ---
     SENDCHAR
     Description: Send a single character to terminal sessions
@@ -44,10 +44,15 @@ Commands start with a keyword and are followed by a space and any arguments appr
 ---
     SENDKEY
     Description: Send keystrokes to terminal sessions
-    Status: **Not Implemented**
-    Parameters: Keystrokes encapsulated in parenthesis See: https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send%28v=vs.110%29.aspx
+    Status: Implemented
+    Parameters: Keystrokes encapsulated in squirly braces
     Example: SENDKEY {ENTER}
-    Example: SENDKEY {^L}
+    Example: SENDKEY ^L ** A known issue exists sending keystrokes with special keys
+
+See: [[SendKey Keylist|SendKey.Keylist]] 
+
+See: https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send%28v=vs.110%29.aspx
+
 ---
     SLEEP
     Description: Delay execution of next script line for the specified number of milliseconds. 1000ms = 1 sec
