@@ -97,7 +97,7 @@ Variables are encapsulated starting with **<%VAR(** and ending with **)%>** and 
     SENDCHAR l
     SLEEP 500
     SENDCHAR s
-    SENDKEY [ENTER]
+    SENDKEY {ENTER}
     SENDLINE echo This terminal session is connected to <%VAR(Session.Hostname)%>
 
 Would result in (assuming your session host name is foo.bar.com):
