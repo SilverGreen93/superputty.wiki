@@ -140,7 +140,9 @@ Predefined Task List
    * **GotoCommandBar** sets the active control to the Command Bar command input field
    * **GotoConnectBar** sets the active control to the Connection bar host input field
    * **FocusActiveSession** resets the focus to the last active session
-   * **OpenScriptEditor** open a dialog allowing you to load/save/edit and send the resulting multiline list of commands to active session windows
+   * **OpenScriptEditor** open a dialog allowing you to load/save/edit and send the resulting multiline list 
+of commands to active session windows
+   * **RenameTab** Open a dialog allowing you to rename the active tab
 
 #### Configuration Files ####
 
