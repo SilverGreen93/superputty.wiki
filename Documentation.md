@@ -168,6 +168,7 @@ For advanced logging settings and application runtime settings there is a file c
 
 #### Command Bar ####
 
+If you need to specify a port for your connection, use the format `HOSTNAME:PORT` in the *Host* field.
 #### Layout Toolwindow ####
 
 #### Log Viewer ####
