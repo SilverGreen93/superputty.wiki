@@ -15,6 +15,9 @@ These are some guidelines that developers should be using when working on the Su
 Clone repository from GitHub https://github.com/jimradford/superputty
 Open SuperPutty.sln with Visual Studio, Press the F6 Key to build solution
 
+#### Using alternative development environments
+In case your're using another dev environment, like e.g. SharpDevelop, you'll additionally need:
+* ["Microsoft Windows SDK for Windows 7 and .NET Framework 3.5 SP1"](https://www.microsoft.com/en-us/download/details.aspx?id=3138)
 
 ## Patches
 
