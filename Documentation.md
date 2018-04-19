@@ -16,7 +16,7 @@ Licensed under a liberal MIT/X11 License, which allows this program and source c
 ### Quick Start ###
 
 #### Download SuperPutty ####
-Visit the [Releases] (https://github.com/jimradford/superputty/releases) page to download the latest stable version of SuperPutty.
+Visit the [Releases](https://github.com/jimradford/superputty/releases) page to download the latest stable version of SuperPutty.
 
 Source code can be downloaded from our [Git repository](https://github.com/jimradford/superputty).
 
