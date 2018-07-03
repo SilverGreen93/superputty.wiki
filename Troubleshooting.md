@@ -6,5 +6,6 @@ Over the years I've had people email me about startup issues. Although the follo
 * Attempt to run with Admin rights
 * Remove config file in-case of possible corruption?
 * Make sure you have permissions to write the sessions file and logfile to the filesystem
+* Try renaming or deleting the superputty.settings file (found in c:\users\username\) 
 
 
