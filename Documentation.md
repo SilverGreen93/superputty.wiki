@@ -193,5 +193,4 @@ A scripting language to automate tasks such as logging in is scheduled to be add
   * Click the Issues tab button on the right for other bug reports from users and developers
 
 ## External Articles ##
-  * A great guide on getting SuperPutty setup.  http://automation-nation.org/superputty-tutorial
   * Using SuperPuTTY with [GNS3](http://www.gns3.com/) Video https://www.youtube.com/watch?v=ftl-daekJ8c
