@@ -160,7 +160,7 @@ Will show something similar to this:
 
     C:\Users\jradford
 
-For advanced logging settings and application runtime settings there is a file called SuperPutty.exe.config in the application directory that allows runtime configuration of the SuperPuTTY Application. If you are familier with Log4Net this is where the settings are. This file is for advanced users and in most cases will be left default.
+For advanced logging settings and application runtime settings there is a file called SuperPutty.exe.config in the application directory that allows runtime configuration of the SuperPuTTY Application. If you are familiar with Log4Net this is where the settings are. This file is for advanced users and in most cases will be left default.
 
 ### Windows and Toolbars ###
 
