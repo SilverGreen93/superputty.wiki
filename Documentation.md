@@ -124,7 +124,7 @@ The SuperPuTTY application allows you to define hotkeys to run a specific predef
    * **F11** Switch To/From Fullscreen mode
 
 Other Hotkeys (cannot be changed by user)
-   * **CTRL+SHIFT+F8** Toggle command mask mode
+   * **CTRL+SHIFT+8** Toggle command mask mode
    * **F3** Display or Hide the Menu Bar
    * **CTRL+S** Save current window layout to the active layout
 
@@ -178,7 +178,7 @@ This opens a logging window useful for debugging or error reporting
 ### Command Line Arguments ###
 SuperPutty can be started and controlled from the command line. This allows SuperPutty to be started from other applications. Starting _SuperPutty.exe --help_ from a command prompt will open a dialog showing valid command line arguments
 ### Command Bar ###
-The command bar is used to send commands to open sessions. You can also mask any input in this box by enabling Toggle Command Mask `[CTRL+SHIFT+F8]` All keystrokes are passed through. 
+The command bar is used to send commands to open sessions. You can also mask any input in this box by enabling Toggle Command Mask `[CTRL+SHIFT+8]` All keystrokes are passed through. 
 
 ### File Transfers ###
 ### Layouts ###
