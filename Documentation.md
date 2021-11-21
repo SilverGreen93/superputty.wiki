@@ -185,7 +185,11 @@ The command bar is used to send commands to open sessions. You can also mask any
 ## Scripting ##
 A scripting language to automate tasks such as logging in is scheduled to be added to a future release.
 ### Script Reference ###
+Coming Eventually
 ### Script Examples ###
+Coming Eventually
+## Logfile Configuration ##
+By default SuperPutty is configured to create a logfile in %TEMP%/SuperPutty.log this can be modified or disabled all together by modifying the SuperPutty.exe.config file that is located in the installation folder of SuperPutty. See issue #830 for some examples. 
 ## Known Issues ##
   * Conflict with TeamViewer's QuickConnect Feature ([Issue 309](https://github.com/jimradford/superputty/issues/309))
 > > "This issue is being caused by TeamViewer's QuickConnect feature that adds an additional button to every windows toolbar for easy sharing. Adding putty.exe to exception list under the advanced settings solves the problem for me." ([phil.pav](https://code.google.com/p/superputty/issues/detail?id=309#c5))
