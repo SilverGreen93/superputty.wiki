@@ -190,6 +190,8 @@ Coming Eventually
 Coming Eventually
 ## Logfile Configuration ##
 By default SuperPutty is configured to create a logfile in %TEMP%/SuperPutty.log this can be modified or disabled all together by modifying the SuperPutty.exe.config file that is located in the installation folder of SuperPutty. See [Issue 830](https://github.com/jimradford/superputty/issues/830) for some examples. 
+## Configuration File / Settings Storage ##
+SuperPutty will by default store its settings in a file located in %USERPROFILE%\SuperPuTTY.settings, _unless_ that file exists in the applications directory (portable mode). This allows storing settings on a thumbdrive for portability. The configuration file is XML formatted and can be edited with a text editor. SuperPuTTY must be reloaded for changes to the configuration file to take effect.
 ## Known Issues ##
   * Conflict with TeamViewer's QuickConnect Feature ([Issue 309](https://github.com/jimradford/superputty/issues/309))
 > > "This issue is being caused by TeamViewer's QuickConnect feature that adds an additional button to every windows toolbar for easy sharing. Adding putty.exe to exception list under the advanced settings solves the problem for me." ([phil.pav](https://code.google.com/p/superputty/issues/detail?id=309#c5))
