@@ -205,7 +205,7 @@ SuperPutty will by default store its settings in a file located in %USERPROFILE%
 Instructions from [greg-michael](https://github.com/greg-michael) in [Issue 752](https://github.com/jimradford/superputty/issues/752)
 
 In PuTTy:
-Load you Default settings
+Load your Default settings
 
   *   Make whatever changes you like to customize your profile, most importantly, in the Connection -> SSH -> Auth section, add you private key file generated from Pagent or whatever other tool used to generate your private key
 Save your settings as a different name, for example: Default-Rajeeshckr
@@ -214,13 +214,13 @@ Save your settings as a different name, for example: Default-Rajeeshckr
 
 Open Super PuTTy and create a new session
 
-  *   In the PuTTy Session Profile, select your newly created profile (Default-Rajeeshckr)
-Save and connect to your new session
-Accept defaults for server certificate if prompted
-Login as normal with user/pass
-Run ssh-keygen and generate a local private key (this does not need to be done each time, but assures that the permissions are set properly)
-Paste your PUBLIC key that you created (when you generated the private key) into the ~/.ssh/authorized_keys file.
+1. In the PuTTy Session Profile, select your newly created profile (Default-Rajeeshckr)
+1. Save and connect to your new session
+1. Accept defaults for server certificate if prompted
+1. Login as normal with user/pass
+1. Run ssh-keygen and generate a local private key (this does not need to be done each time, but assures that the permissions are set properly)
+1. Paste your PUBLIC key that you created (when you generated the private key) into the ~/.ssh/authorized_keys file.
 
-Once you’ve shared your public key with your hosts and stored it in the ~/.ssh/authorized_keys file, you will not have to enter your user/pass when logging in.  I do this on every Linux box I touch.
+Once you’ve shared your public key with your hosts and stored it in the ~/.ssh/authorized_keys file, you will not have to enter your user/pass when logging in.
 
-You can also use the -i <ppk file> parameter in the session configuration to specify the ppk file to use.
+You can also use the -i <ppk file> you generated with Pageant parameter in the session configuration under Extra PuTTY Arguments to specify the ppk file to use.
