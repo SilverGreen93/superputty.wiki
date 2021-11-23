@@ -60,6 +60,13 @@ See: https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send
     Parameters: Int
     Example: SLEEP 1000
 ---
+    PROMPT
+    Description: Request input from user
+    Status: Implemented
+    Parameters: String The text to be displayed in the dialog box 
+    Example: PROMPT What is your password?
+    Added: v1.4.0.11
+---
 
 ### Variable Reference
 
