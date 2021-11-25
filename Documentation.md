@@ -1,34 +1,43 @@
 ## Introduction to SuperPuTTY ##
-SuperPutty is a Windows application used primarily as a window manager for the PuTTY SSH Client. It allows you to embed PuTTY terminal instances inside of a windows form providing a better tabbed interface when multiple connections are used. Additionally SuperPutty has support for using pscp.exe to transfer files to and from a remote host. Local terminal sessions can be started with MinTTY.
+SuperPuTTY is a Windows application used primarily as a window manager and multi session manager for the [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) SSH Client. It allows you to embed [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) terminal instances inside of a windows form providing a better tabbed interface when multiple connections are used. Additionally SuperPuTTY has support for using [pscp.exe](http://www.chiark.greenend.org.uk/~sgtatham/putty/) to transfer files to and from a remote host. Local terminal sessions can be started with MinTTY, as well as RDP, PowerShell and other terminal applications.
 
-SuperPutty does not do any ssh or terminal management itself since PuTTY does an excellent job of this.
+SuperPuTTY does not do any ssh or terminal management itself since PuTTY does an excellent job of this.
 
 ### License ###
 Licensed under a liberal MIT/X11 License, which allows this program and source code to be used in both commercial and non-commercial applications. Complete text can be found in the [License.txt](https://github.com/jimradford/superputty/blob/master/License.txt) file included with the download.
 
 ### System Requirements ###
-  * A PC running Windows (XP, Vista, Windows 7, Windows 8, Windows 10)
+  * A PC running Windows (XP, Vista, Windows 7, Windows 8, Windows 10, Windows 11)
   * Running under Linux with Mono and or Wine is not supported due to the Windows proprietary hooks required for the application to run properly
-  * The Microsoft .NET Framework 3.5 or newer
+  * The Microsoft .NET Framework 4.51 or newer
   * 32 and 64 bit operating systems are supported
   * The [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) SSH Client
 
+Optional
+  * [KiTTY](https://sw.kovidgoyal.net/kitty/) GPU based terminal emulator
+  * [Pscp](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Putty Secure file transfer over SSH
+  * [cygterm](https://github.com/yoshinrt/cygterm) Cygwin console
+  * [VNC](https://www.realvnc.com/en/connect/download/viewer/) VNC Viewer
+  * [RDP](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-clients) Remote Desktop Protocol
+  * [MinTTY](https://mintty.github.io/) Terminal Emulator for Cygwin
+  * [PowerShell](https://docs.microsoft.com/en-us/powershell/) Local Console for Windows
+
 ### Quick Start ###
 
-#### Download SuperPutty ####
-Visit the [Releases](https://github.com/jimradford/superputty/releases) page to download the latest stable version of SuperPutty.
+#### Download SuperPuTTY ####
+Visit the [Releases](https://github.com/jimradford/superputty/releases) page to download the latest stable version of SuperPuTTY.
 
 Source code can be downloaded from our [Git repository](https://github.com/jimradford/superputty).
 
 More information on the source code and requirements can be found [in our Developers document](Developers.md).
 
-#### Install SuperPutty ####
+#### Install SuperPuTTY ####
 SuperPuTTY as of v1.4.0.7 is available with an installer, look for the file named 
-SuperPuttySetup-vx.x.x.x.msi where the x's are replaced by the version number on the downloads page. This is the recommended way to install SuperPuTTY
+`SuperPuttySetup-vx.x.x.x.msi` where the x's are replaced by the version number on the downloads page. This is the recommended way to install SuperPuTTY for most users.
 
-SuperPuTTY is available as a portable ZIP file, Simply unzip the files to a chosen location on your local disk. It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.7".
+SuperPuTTY is also available as a portable ZIP file, Simply unzip the files to a chosen location on your local disk. It is recommended to store it in a directory which maintains the version number of SuperPuTTY.  For example, the directory could be named  "C:\SuperPuTTY\SuperPutty-v1.4.0.7".
 
-Depending on the version, the newly extracted files will look something:
+Depending on the version, the newly extracted files will look something like the following:
 ```
 License.txt       
 SuperPutty.exe         
@@ -41,11 +50,11 @@ SuperPutty.pdb
 themes
 ```
 ## Getting Started ##
-## SuperPutty Interface ##
+## SuperPuTTY Interface ##
 ### Menus and Settings ###
   * **File Menu**
-    * **Import Sessions** This allows you to import session configuration information from putty, puttyCM, older versions of SuperPutty or files exported by current versions of SuperPutty
-    * **Export Sessions** Export all sessions currently configured to an xml file for archival or for importing to another machine running SuperPutty
+    * **Import Sessions** This allows you to import session configuration information from putty, puttyCM, older versions of SuperPuTTY or files exported by current versions of SuperPuTTY
+    * **Export Sessions** Export all sessions currently configured to an .xml file for archival or for importing to another machine running SuperPuTTY
     * **Open Session** Opens a dialog box with a list of your sessions, double clicking on any session will star that session.
     * **Switch Session** Switch focus to another running sessions, can also be configured as a hot-key for switching under the Tools -> Options menu
     * **Edit Sessions in Notepad** Launches notepad with the raw xml session date for manual updates.
@@ -79,8 +88,8 @@ themes
          * **Session Tree**
             * Font - Change the default font used in the session tree list
             * Search - Set the session tree search method
-               * CaseSensitive Forces searches to be case sensitive
-               * CaseInsensitive Forces searches to be non case sensitive
+               * _CaseSensitive_ Forces searches to be case sensitive
+               * _CaseInsensitive_ Forces searches to be non case sensitive
                * Regex Allows using a regular expression when searching for sessions
             * Options: 
                * Expand on Startup forces session tree view to be full expanded when SuperPuTTY opens
@@ -88,8 +97,8 @@ themes
                * Show Search allows you to make the search box visible or hidden
          * **Tabs and Docking**
             * Tab Text - Changes how the text on open tabs are displayed
-               * Static ??
-               * Dynamic ??
+               * Static Forces the tab to display the text specified under the session name
+               * Dynamic Allows the terminal window to set the text displayed on the tab
                * Mixed ??
             * Switching - Set the method and order for hotkey switching between tabs
                * Visual: Left to Right, Top to Bottom
@@ -109,13 +118,13 @@ themes
             * Minimize to Tray when checked forces SuperPuTTY to minimize to the tray area instead of the Windows Task Bar
             * Show Document Icons ??
             * Case Sensitive Search ??
-      * **Shortcuts Tab** Here you can define shortcut keys to execute specific pre-defined functions in SuperPutty
+      * **Shortcuts Tab** Here you can define shortcut keys to execute specific pre-defined functions in SuperPuTTY
       * **Advanced Tab** Control advance application settings
   * **Help Menu**
     * **Documentation** Opens the local documentation if installed, otherwise prompts you to load the online documentation (this)
     * **Diagnostics** Useful tools for developers, Log Window Locations will print the location of any open session windows to the log, Kill stray processes will kill any putty.exe instances running
-    * **Check for updates** Check for a newer version of the SuperPutty application
-    * **About SuperPutty** Brings up a dialog box with information on the SuperPutty application itself
+    * **Check for updates** Check for a newer version of the SuperPuTTY application
+    * **About SuperPuTTY** Brings up a dialog box with information on the SuperPuTTY application itself
 
 ### Hotkeys ###
 
@@ -146,22 +155,6 @@ Predefined Task List
 of commands to active session windows
    * **RenameTab** Open a dialog allowing you to rename the active tab
 
-#### Configuration Files ####
-
-SuperPuTTY's main settings file is by default located where the USERPROFILE environmental variable is pointed. It is called SuperPuTTY.Settings. You should not directly edit this file but instead use the Tools->Options (**F2** Key) to change settings.
-
-If the SuperPutty.settings file does not exist it will be created in the USERPROFILE directory. It can be moved to the Folder where the SuperPutty.exe is located and will be loaded and saved to that location for a more portable solution.
-
-From a Windows Command Prompt (cmd.exe) you can type the following command to view the folder location where the settings are located:
-
-    C:\>echo %USERPROFILE%
-
-Will show something similar to this:
-
-    C:\Users\jradford
-
-For advanced logging settings and application runtime settings there is a file called SuperPutty.exe.config in the application directory that allows runtime configuration of the SuperPuTTY Application. If you are familiar with Log4Net this is where the settings are. This file is for advanced users and in most cases will be left default.
-
 ### Windows and Toolbars ###
 
 #### Sessions Toolwindow ####
@@ -172,7 +165,6 @@ If you need to specify a port for your connection, use the format `HOSTNAME:PORT
 #### Layout Toolwindow ####
 
 #### Log Viewer ####
-
 This opens a logging window useful for debugging or error reporting
 
 ### Command Line Arguments ###
@@ -190,37 +182,50 @@ Coming Eventually
 Coming Eventually
 ## Logfile Configuration ##
 By default SuperPutty is configured to create a logfile in %TEMP%/SuperPutty.log this can be modified or disabled all together by modifying the SuperPutty.exe.config file that is located in the installation folder of SuperPutty. See [Issue 830](https://github.com/jimradford/superputty/issues/830) for some examples. 
+
 ## Configuration File / Settings Storage ##
-SuperPutty will by default store its settings in a file located in %USERPROFILE%\SuperPuTTY.settings, _unless_ that file exists in the applications directory (portable mode). This allows storing settings on a thumbdrive for portability. The configuration file is XML formatted and can be edited with a text editor. SuperPuTTY must be reloaded for changes to the configuration file to take effect.
+SuperPuTTY's main settings file is by default located where the USERPROFILE environmental variable is pointed. It is called `SuperPuTTY.settings`. You should not directly edit this file but instead use the Tools->Options (**F2** Key) to change settings.
+
+If the SuperPutty.settings file does not exist it will be created in the USERPROFILE directory. It can be moved to the Folder where the SuperPutty.exe is located and will be loaded and saved to that location for a more portable solution.
+
+From a Windows Command Prompt (`cmd.exe`) you can type the following command to view the folder location where the settings are located:
+
+    C:\>echo %USERPROFILE%
+
+Will show something similar to this:
+
+    C:\Users\jradford
+
+For advanced logging settings and application runtime settings there is a file called SuperPutty.exe.config in the application directory that allows runtime configuration of the SuperPuTTY Application. If you are familiar with Log4Net this is where the settings are. This file is for advanced users and in most cases will be left default.
+
+## Passwordless Login via Private Key ##
+You can use a private key to securely login to a remote device such as a server, router or switch without having to enter a password.
+
+1. Use the [PuttyGen.exe](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) application to generate a public/private keypair
+1. Click the Generate button and follow the instructions on the screen to generate a public and private keypair.
+1. Optionally Set a passphrase by entering it in the Key passphrase field, and the confirm passphrase field (Note, if you do this you will be required to enter the passphrase every time you attempt to use this key to login to a remote device for added security).
+1. Click the Save public key button and save the public key to a file on your computer.
+1. Click the Save private key button and save the private key in a secure location on your computer. *Note: anyone with access to this file will be able to use it to gain access to any devices where you have installed the public key as described below.
+
+### Install your Public Key on a Unix host ###
+1. edit / create a file `~/.ssh/authorized_keys`
+1. Add a single line to the file "`ssh-rsa <the string of your key>`"
+
+Note: The Key typically starts with **AAAA** and ends with **==**. So the line you added might look something like the following: 
+`ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAQEAz9P7Wi4HPWdB0zKY/E4b/ePJu408WzN/eW+BcUY0nUWMiHUDfHQyOUBCFtw/XwlQln6n9CKAF9fp8Xv6jqfqqicYvdUqzui/lflRBFZL+2Msg8M0tBni4uFfbfspRJD1fRL/LR8z0o9Cvt0cHitXZWpBie+b2+bknenL+Dy3KdevDtZSVTWO2zlHEht84TacaoslPSYrZUtIn5MMi3JWchZzsx5PF52XJCxq9hx7u3HUUKcJllOmoCQxLJeg3EDW04oHpNAmnh2bjTP8pCxRqJX9Tj+wJWy5SEhculEV1mJ+D1pbN5UgVe7Y2dgSM4eL0fX2rkBzs2fGHY6srxwW9Q==`
+
+### Install your Public Key on a Cisco Router ###
+
+### Configure your SuperPuTTY Session to use the private key ###
+1. Create a new session, or edit an existing session
+1. For the Login Username put the login username of the account on the remote device you will be logging into. If you leave this blank, the private key will still work, however you will be required to enter the correct username under which the public key is installed.
+1. under Extra Arguments: `-i path\to\private_key.ppk` (the private key you saved in a previous step).
+
 ## Known Issues ##
   * Conflict with TeamViewer's QuickConnect Feature ([Issue 309](https://github.com/jimradford/superputty/issues/309))
 > > "This issue is being caused by TeamViewer's QuickConnect feature that adds an additional button to every windows toolbar for easy sharing. Adding putty.exe to exception list under the advanced settings solves the problem for me." ([phil.pav](https://code.google.com/p/superputty/issues/detail?id=309#c5))
 
-  * Click the Issues tab button on the right for other bug reports from users and developers
+  * Click the Issues button on the top toolbar for other bug reports from users and developers
 
 ## External Articles ##
   * Using SuperPuTTY with [GNS3](http://www.gns3.com/) Video https://www.youtube.com/watch?v=ftl-daekJ8c
-
-## Login via Private Key ##
-Instructions from [greg-michael](https://github.com/greg-michael) in [Issue 752](https://github.com/jimradford/superputty/issues/752)
-
-In PuTTy:
-Load your Default settings
-
-  *   Make whatever changes you like to customize your profile, most importantly, in the Connection -> SSH -> Auth section, add you private key file generated from Pagent or whatever other tool used to generate your private key
-Save your settings as a different name, for example: Default-Rajeeshckr
-
-* This assumes you are logging into a *Nix based OS *
-
-Open Super PuTTy and create a new session
-
-1. In the PuTTy Session Profile, select your newly created profile (Default-Rajeeshckr)
-1. Save and connect to your new session
-1. Accept defaults for server certificate if prompted
-1. Login as normal with user/pass
-1. Run ssh-keygen and generate a local private key (this does not need to be done each time, but assures that the permissions are set properly)
-1. Paste your PUBLIC key that you created (when you generated the private key) into the ~/.ssh/authorized_keys file.
-
-Once you’ve shared your public key with your hosts and stored it in the ~/.ssh/authorized_keys file, you will not have to enter your user/pass when logging in.
-
-You can also use the -i <ppk file> you generated with Pageant parameter in the session configuration under Extra PuTTY Arguments to specify the ppk file to use.
