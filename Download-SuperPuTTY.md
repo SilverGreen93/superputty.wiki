@@ -1,5 +1,5 @@
 
-SuperPuTTY is available in both Binary and Source Form from our [GitHub project page](https://github.com/jimradford/superputty/releases)
+SuperPuTTY is available in both Binary and Source Form from our [GitHub project page](https://linkify.me/GueknjO)
 
 ## Binary Releases
 
