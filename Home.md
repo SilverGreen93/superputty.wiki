@@ -4,7 +4,7 @@ SuperPutty is a Windows GUI Application that allows the PuTTY SSH Client to be o
 SuperPutty is written in C# and runs on any Windows platform supporting the .NET Framework 3.5 or newer.
 
 ## Download ##
-You can download the latest release from our Latest Release Page at [https://github.com/jimradford/superputty/releases/latest](https://linkify.me/t5qH5HN) for more information see our [Download SuperPuTTY] Page.
+You can download the latest release from our Latest Release Page at [https://github.com/jimradford/superputty/releases/download/SuperPuTTY-1.4.10.zip](https://linkify.me/kfzjwOA) for more information see our [Download SuperPuTTY] Page.
 
 ## Features ##
   * Includes Installer
