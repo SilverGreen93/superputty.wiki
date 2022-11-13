@@ -115,3 +115,9 @@ Would result in (assuming your session host name is foo.bar.com):
     this terminal session is connected to foo.bar.com
     jradford@foo:~>
 
+Typical usage:
+
+    #!/bin/spsl
+    SENDLINE sudo -i
+    SENDLINE mc
+    SENDLINE ./do-some-stuf.sh
